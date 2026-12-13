@@ -1,7 +1,7 @@
 // === FILE: src/Alerts.jsx ===
 import { useState, useEffect } from 'react';
 
-const PHP_BASE_URL = 'http://localhost/attendance';
+const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
 const ALERTS_API_URL = `${PHP_BASE_URL}/admin/alerts.php?format=json`;
 
 export default function Alerts() {
