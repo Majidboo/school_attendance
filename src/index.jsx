@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import logoImg from '../assets/download (2) (1).jpg';
 
 const API_BASE_URL = '/api';
 const REACT_BASE_URL = 'http://localhost:5173';
@@ -104,7 +105,7 @@ export default function Index() {
     <div
       className="min-h-screen w-full flex items-center justify-center p-4 overflow-hidden text-[#064e3b] bg-cover bg-center bg-no-repeat"
       style={{
-        backgroundImage: `radial-gradient(125% 125% at 50% 10%, rgba(236, 253, 245, 0.9) 0%, rgba(209, 250, 229, 0.85) 100%), url('/download (2) (1).jpg')`,
+        backgroundImage: `radial-gradient(125% 125% at 50% 10%, rgba(236, 253, 245, 0.9) 0%, rgba(209, 250, 229, 0.85) 100%), url("${logoImg}")`,
       }}
     >
       {/* FULLSCREEN ANIMATED LOADING OVERLAY */}
@@ -152,7 +153,7 @@ export default function Index() {
           {/* Avatar Circle with Logo */}
           <div className="w-[84px] h-[84px] bg-gradient-to-br from-[#059669] to-[#064e3b] rounded-full mb-2 shadow-[0_8px_16px_-4px_rgba(6,78,59,0.25)] border-2 border-white flex items-center justify-center overflow-hidden">
             <img
-              src="/download (2) (1).jpg"
+              src={logoImg}
               alt="Phronesis Logo"
               className="w-20 h-20 rounded-full object-cover"
             />
