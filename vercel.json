@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/api/$1" },
+    { "source": "/auth/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/auth/$1" },
+    { "source": "/login_logout/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/login_logout/$1" },
+    { "source": "/admin/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/admin/$1" },
+    { "source": "/manage_web/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/manage_web/$1" },
+    { "source": "/student_attendance/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/student_attendance/$1" },
+    { "source": "/edit_student/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/edit_student/$1" },
+    { "source": "/know_faces/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/know_faces/$1" },
+    { "source": "/assets/(.*)", "destination": "https://phronesispre-schoolers.kesug.com/assets/$1" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
