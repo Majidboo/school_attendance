@@ -6,7 +6,7 @@ import {
   User, Database, Key, ShieldCheck, CloudUpload, ArrowLeft, Info
 } from 'lucide-react';
 
-const PHP_BASE_URL = 'http://localhost/attendance';
+const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
 const API_URL = `${PHP_BASE_URL}/edit_student/edit_student.php`;
 
 export default function EditStudent() {
