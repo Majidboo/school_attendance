@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import logoImg from './assets/download (2) (1).jpg';
 
-const API_BASE_URL = 'https://phronesispre-schoolers.kesug.com/api';
+const API_BASE_URL = 'https://database-6rf5.onrender.com/api';
 const REACT_BASE_URL = window.location.origin;
 
 export default function Index() {
