@@ -10,7 +10,7 @@ import {
 
 Chart.register(DoughnutController, ArcElement, Tooltip, Legend);
 
-const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
+const PHP_BASE_URL = 'https://database-6rf5.onrender.com';
 const DASHBOARD_API_URL = `${PHP_BASE_URL}/login_logout/student_dashboard.php?format=json`;
 
 export default function StudentDashboard() {
