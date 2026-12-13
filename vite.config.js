@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 
-const PHP_TARGET = 'http://localhost/attendance';
+const PHP_TARGET = 'https://phronesispre-schoolers.kesug.com';
 
 // https://vite.dev/config/
 export default defineConfig({
