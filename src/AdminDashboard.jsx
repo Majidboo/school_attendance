@@ -33,7 +33,7 @@ import {
 
 Chart.register(DoughnutController, ArcElement, Tooltip, Legend);
 
-const PHP_BASE_URL = 'http://localhost/attendance';
+const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
 const MANAGE_API_URL = `${PHP_BASE_URL}/manage_web/manage_students.php?format=json`;
 
 export default function AdminDashboard() {
