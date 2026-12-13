@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 
-const PHP_TARGET = 'https://phronesispre-schoolers.kesug.com';
+const PHP_TARGET = 'https://database-6rf5.onrender.com';
 const VERCEL_TARGET = process.env.VERCEL_URL
   ? `https://${process.env.VERCEL_URL}`
   : 'https://schoolattendance-three.vercel.app';
