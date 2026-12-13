@@ -14,7 +14,7 @@ import {
   Plus,
 } from 'lucide-react';
 
-const PHP_BASE_URL = 'http://localhost/attendance';
+const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
 const API_URL = `${PHP_BASE_URL}/manage_web/manage_grades.php`;
 
 export default function ManageGrades() {
