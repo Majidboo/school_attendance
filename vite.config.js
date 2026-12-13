@@ -4,10 +4,17 @@ import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 
 const PHP_TARGET = 'https://phronesispre-schoolers.kesug.com';
+const VERCEL_TARGET = process.env.VERCEL_URL
+  ? `https://${process.env.VERCEL_URL}`
+  : 'https://schoolattendance-three.vercel.app';
 
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  define: {
+    __PHP_TARGET__: JSON.stringify(PHP_TARGET),
+    __VERCEL_TARGET__: JSON.stringify(VERCEL_TARGET),
+  },
   server: {
     // SPA fallback (Vite does this by default for appType:'spa', but explicit
     // doesn't hurt and documents intent).
