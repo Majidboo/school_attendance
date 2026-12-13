@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import logoImg from '../assets/download (2) (1).jpg';
+import logoImg from './assets/download (2) (1).jpg';
 
 const API_BASE_URL = '/api';
 const REACT_BASE_URL = 'http://localhost:5173';
