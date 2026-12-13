@@ -6,7 +6,7 @@ import {
   ArrowLeft, User, GraduationCap, Info, CloudCheck, Eraser, Trash2, CloudUpload
 } from 'lucide-react';
 
-const PHP_BASE_URL = 'http://localhost/attendance';
+const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
 const API_URL = `${PHP_BASE_URL}/edit_student/edit_grades.php`;
 
 const SUBJECTS = ['Filipino', 'Science', 'Math', 'English', 'Values and Art'];
