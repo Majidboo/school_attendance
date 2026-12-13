@@ -8,7 +8,7 @@ import {
   Save, Plus, PlusCircle, Grid3X3, UserRound, Loader2,
 } from 'lucide-react';
 
-const PHP_BASE_URL = 'http://localhost/attendance';
+const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
 const API_URL = `${PHP_BASE_URL}/admin/attendance_list.php`;
 
 const SUBJECTS = ['Filipino', 'Science', 'Math', 'English', 'Values and Art'];
