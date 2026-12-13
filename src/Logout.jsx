@@ -1,7 +1,7 @@
 // === FILE: src/Logout.jsx ===
 import { useState } from 'react';
 
-const PHP_BASE_URL = 'http://localhost/attendance';
+const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
 const LOGOUT_CONFIRM_URL = `${PHP_BASE_URL}/login_logout/lagout.php?action=confirm&format=json`;
 
 export default function Logout() {
