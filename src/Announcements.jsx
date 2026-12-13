@@ -6,7 +6,7 @@ import {
   Star, Globe2, Calendar, Paperclip, User, Send, MailOpen,
 } from 'lucide-react';
 
-const PHP_BASE_URL = 'http://localhost/attendance';
+const PHP_BASE_URL = 'https://phronesispre-schoolers.kesug.com';
 const API_URL = `${PHP_BASE_URL}/admin/admin_messages.php`;
 
 export default function Announcements() {
